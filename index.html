@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOMIEN | Modern Premium Essentials</title>
+  <meta name="description" content="MOMIEN is a minimalist, modern clothing brand offering premium, high-quality linen, knitwear, and accessories tailored for the contemporary wardrobe.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Remix Icons (Premium Vector Icons) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="mobile-toggle">
+        <i class="ri-menu-line"></i>
+      </div>
+      
+      <a href="#" class="logo">MOMIEN</a>
+      
+      <nav class="nav-menu">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#journal">Journal</a></li>
+        <li><a href="#newsletter">Subscribe</a></li>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#" class="nav-icon"><i class="ri-search-line"></i></a>
+        <a href="#" class="nav-icon"><i class="ri-user-line"></i></a>
+        <a href="#" class="nav-icon cart-icon">
+          <i class="ri-shopping-bag-line"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-tagline">Edition 01 / The Art of Less</span>
+        <h1>Sophisticated <span>simplicity</span> for modern living.</h1>
+        <p>A collection curated with clean lines, high-end Italian textiles, and an uncompromising dedication to minimalist aesthetics.</p>
+        <div style="display: flex; gap: 20px;">
+          <a href="#collection" class="btn">Shop Collection</a>
+          <a href="#story" class="btn btn-secondary">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-bg">
+        <img src="./assets/hero_bg.png" alt="MOMIEN Editorial Lookbook">
+      </div>
+    </section>
+
+    <!-- Brand Intro Story Section -->
+    <section id="story" class="brand-intro">
+      <div class="brand-intro-text">
+        <span class="hero-tagline">Our Philosophy</span>
+        <h2>Crafted to endure, designed to breathe.</h2>
+        <p>We believe clothing should be an investment in confidence. MOMIEN products are created in limited quantities using high-grade organic linen, merino wool, and pure silk from sustainable family-run Italian workshops.</p>
+        <p>Every seam is double-finished, every cut is architecturally precise. Designed to outlast trends and seasons.</p>
+        <a href="#collection" class="btn btn-secondary">Explore Our Craft</a>
+      </div>
+      <div class="brand-intro-image">
+        <!-- We use the hero image as background or another editorial look here -->
+        <img src="./assets/hero_bg.png" alt="MOMIEN Textile Close-up">
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="collection" class="products-section">
+      <div class="section-header">
+        <div>
+          <span class="hero-tagline">New Arrivals</span>
+          <h2>The Summer Capsule</h2>
+        </div>
+        <p>Meticulously sourced, thoughtfully tailored. Essential silhouettes for the modern wardrobe.</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="./assets/product_blazer.png" alt="Oat Linen Blazer">
+            <div class="product-overlay">
+              <button class="btn-quick-add" data-id="p1">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Outerwear</span>
+            <h3 class="product-title">Oat Linen Blazer</h3>
+            <span class="product-price">$320.00</span>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="./assets/product_sweater.png" alt="Silk Knit Sweater">
+            <div class="product-overlay">
+              <button class="btn-quick-add" data-id="p2">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Knitwear</span>
+            <h3 class="product-title">Silk Knit Sweater</h3>
+            <span class="product-price">$240.00</span>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="./assets/product_trousers.png" alt="Structured Charcoal Trousers">
+            <div class="product-overlay">
+              <button class="btn-quick-add" data-id="p3">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Pants</span>
+            <h3 class="product-title">Structured Charcoal Trousers</h3>
+            <span class="product-price">$180.00</span>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="./assets/product_bag.png" alt="Minimalist Leather Tote">
+            <div class="product-overlay">
+              <button class="btn-quick-add" data-id="p4">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Accessories</span>
+            <h3 class="product-title">Minimalist Leather Tote</h3>
+            <span class="product-price">$450.00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+      <div class="newsletter-content">
+        <span class="hero-tagline" style="color: var(--accent-gold);">The Journal</span>
+        <h2>Join our circle</h2>
+        <p>Subscribe to receive editorial content, preview private capsule drops, and access member-only collections.</p>
+        
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterInput" placeholder="Enter your email address" required>
+          <button type="submit" class="btn-newsletter">Subscribe</button>
+        </form>
+        <span style="font-size: 0.75rem; color: #6e6e6a; letter-spacing: 0.05em;">We respect your privacy. Unsubscribe at any time.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>MOMIEN</h3>
+        <p>Creating beautiful, high-quality clothing that honors minimalist design principles and sustainable textile craftsmanship.</p>
+        <div class="social-links">
+          <a href="#"><i class="ri-instagram-line"></i></a>
+          <a href="#"><i class="ri-pinterest-line"></i></a>
+          <a href="#"><i class="ri-facebook-line"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <div class="footer-links">
+          <li><a href="#">All Items</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Outerwear</a></li>
+          <li><a href="#">Knitwear</a></li>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Support</h4>
+        <div class="footer-links">
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Care Instructions</a></li>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Corporate</h4>
+        <div class="footer-links">
+          <li><a href="#">Our Philosophy</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Press</a></li>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 MOMIEN Studio. All rights reserved.</p>
+      <p>Designed for the Modern Wardrobe</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide-out Drawer -->
+  <div id="cartBackdrop" class="cart-backdrop">
+    <div id="cartDrawer" class="cart-drawer">
+      <div class="cart-header">
+        <h3>Shopping Bag</h3>
+        <button id="closeCartBtn" class="btn-close-cart"><i class="ri-close-line"></i></button>
+      </div>
+      
+      <div id="cartItems" class="cart-items-container">
+        <!-- Cart items dynamically injected via JS -->
+      </div>
+      
+      <div class="cart-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <span class="cart-subtotal-price">$0.00</span>
+        </div>
+        <button class="btn btn-checkout" onclick="showToast('Checkout module is not configured for demo.')">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
